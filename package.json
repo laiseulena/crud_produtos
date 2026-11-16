@@ -1,0 +1,20 @@
+{
+  "name": "crud_produtos",
+  "version": "1.0.0",
+  "description": "CRUD de produtos desenvolvidos em sala de aula",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laiseulena/crud_produtos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/laiseulena/crud_produtos/issues"
+  },
+  "homepage": "https://github.com/laiseulena/crud_produtos#readme"
+}
