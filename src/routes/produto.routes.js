@@ -5,6 +5,8 @@ const produtoRouter = Router();
 
 produtoRouter.post("/produtos", produtoController.createProdutoController);
 
+produtoRouter.get("/produtos", produtoController.readAllProdutoController);
+
 export default produtoRouter;
 
 //post = criar.

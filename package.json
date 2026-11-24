@@ -1,5 +1,5 @@
 {
-  "name": "crud_produtos_202602",
+  "name": "crud_produtos",
   "version": "1.0.0",
   "description": "CRUD de produtos desenvolvido em sala de aula",
   "main": "index.js",
