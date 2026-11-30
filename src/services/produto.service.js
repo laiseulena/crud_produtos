@@ -15,8 +15,18 @@ async function readAllProdutoService() {
     
     return produtos;
 }
+
+async function deleteProdutoService(id) {
+    const mensagemRetorno = await produtoRepository.deleteProdutoRepository(id);
+    
+    if (!mensagemRetorno) {  //se não houver retorno, significa que houve algum erro na exclusão do produto (!)
+        throw new Error("Erro ao deletar produto!");
+    }
+    return mensagemRetorno;
+}
 export default {
     createProdutoService,
-    readAllProdutoService
+    readAllProdutoService,
+    deleteProdutoService
 }
 // codigo que chama a função de criar produto no repository

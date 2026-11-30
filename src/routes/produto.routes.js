@@ -7,6 +7,8 @@ produtoRouter.post("/produtos", produtoController.createProdutoController);
 
 produtoRouter.get("/produtos", produtoController.readAllProdutoController);
 
+produtoRouter.delete("/produtos/:id", produtoController.deleteProdutoController);
+
 export default produtoRouter;
 
 //post = criar.
