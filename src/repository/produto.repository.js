@@ -66,9 +66,34 @@ function deleteProdutoRepository(id) {
         );
     });
 }
+function updateProdutoRepository(id, produtoAtualizado) {
+    return new Promise((resolve, reject) => {
+        const {
+            nome,
+            valor,
+            tipo
+        } = produtoAtualizado;
+
+        db.run(
+           `UPDATE produto
+            SET nome  = ?, 
+                valor = ?, 
+                tipo  = ?
+             WHERE id = ?`,
+                [nome, valor, tipo, id],
+                error => {
+                    if (error) {
+                        reject(error);
+                    } else {
+                        resolve(produtoAtualizado);
+                    }}
+        );
+    });
+}
 export default {
     createProdutoRepository,
     readAllProdutoRepository,
-    deleteProdutoRepository
+    deleteProdutoRepository,
+    updateProdutoRepository
 }
 // codigo em sql pra criar tabelas

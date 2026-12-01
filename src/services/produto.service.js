@@ -24,9 +24,21 @@ async function deleteProdutoService(id) {
     }
     return mensagemRetorno;
 }
+
+async function updateProdutoService(id, produtoAtualizado) {
+    const produtodoRetorno = await produtoRepository.
+    updateProdutoRepository(id, produtoAtualizado);
+
+    if (!produtodoRetorno) {
+        throw new Error("Erro ao atualizar produto!");
+    }
+    return produtodoRetorno;
+}
 export default {
     createProdutoService,
     readAllProdutoService,
-    deleteProdutoService
+    deleteProdutoService,
+    updateProdutoService
 }
+
 // codigo que chama a função de criar produto no repository

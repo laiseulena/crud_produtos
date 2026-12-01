@@ -28,11 +28,26 @@ async function deleteProdutoController(request, response) {
     } catch (error) {
         response.status(400).send(error.message);
     }
-
 }
+async function updateProdutoController(request, response) {
+    const { id } = request.params;
+    const produtoAtualizado = request.body;
+
+    try {
+        const produtoRetorno = await produtoService.
+        updateProdutoService(id, produtoAtualizado);
+
+        response.status(200).send(produtoRetorno);
+
+    } catch (error) {
+        response.status(400).send(error.message);
+    }
+}
+
 export default {
     createProdutoController,
     readAllProdutoController,
-    deleteProdutoController
+    deleteProdutoController,
+    updateProdutoController
 }
 // codigo que chama a função de criar produto no service
